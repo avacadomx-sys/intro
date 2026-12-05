@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#061522" />
+  <meta name="description" content="A cinematic interactive personal introduction." />
+  <title>Flight Deck | Introduction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- "is-welcome" hides the intro text and controls until the welcome page is dismissed -->
+  <main id="experience" class="is-welcome">
+    <canvas id="scene" aria-label="Interactive 3D aircraft carrier scene"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✳</span><span><p style="font-size:14px;">MADHVENDRA PRATAP SINGH</p></span></div>
+      <div class="topbar-right"><span class="live-dot"></span><span><p style="font-size:14px; color:#000000;">avacadomx@gmail.com<br>+91 9990946795</p></span></div>
+    </header>
+
+    <section class="intro-copy" id="introCopy">
+      <div class="eyebrow"><span class="eyebrow-line"></span><span id="chapterNumber">01 / 06</span><span id="chapterType">FLIGHT DECK BRIEFING</span></div>
+      <h1 id="chapterTitle">Welcome<br><em>aboard.</em></h1>
+      <p id="chapterBody">A little about the person behind the controls. Take a moment, explore, and let the journey begin.</p>
+      <div class="info-foot"><span id="chapterTag">EST.  —  PERSONAL PROFILE</span><span class="info-coordinate" id="coordinate">FLIGHT DECK · 000</span></div>
+    </section>
+
+    <section class="launch-reveal" id="launchReveal" aria-hidden="true">
+      <div class="launch-kicker">CAPABILITIES / FLIGHT RECORD</div>
+      <h2>What I bring</h2><br><em><h2 style="color:#ffb347">to the table.</h2></em>
+      <ul id="skillsList"></ul>
+    </section>
+
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="bottom-ui">
+      <div class="instruction"><span class="press-icon"></span><span id="instructionText">HOLD TO MOVE FORWARD</span></div>
+
+      <!-- Throttle control: hold = taxi, press = take off, click = reset after the mission -->
+      <button id="advanceButton" class="advance-button" type="button" data-mode="hold" aria-label="Press and hold to move forward">
+        <span class="ab-ripple"></span><span class="ab-ripple r2"></span>
+        <span class="ab-callout" id="holdCallout">HOLD</span>
+        <span class="ab-frame"><span class="ab-face">
+          <span class="ab-fill"></span>
+          <span class="ab-stripes l"></span><span class="ab-stripes r"></span>
+          <span class="ab-touch"></span>
+          <span class="ab-core">
+            <span class="ab-hint" id="holdHint">PRESS &amp; HOLD</span>
+            <span class="ab-label" id="buttonLabel">WELCOME</span>
+          </span>
+          <span class="ab-chevrons"><i>›</i><i>›</i><i>›</i></span>
+        </span></span>
+      </button>
+
+      <div class="stage-counter"><span id="stageCurrent">01</span><span class="counter-divider">/</span><span>06</span></div>
+    </div>
+
+    <!-- ===================== WELCOME PAGE (edit the text freely) ===================== -->
+    <section class="welcome" id="welcomeScreen" aria-label="Welcome">
+      <div class="welcome-scan"></div>
+      <div class="welcome-corners"><i class="tl"></i><i class="tr"></i><i class="bl"></i><i class="br"></i></div>
+
+      <div class="w-top w-anim" style="--d:.05">
+        <span>INS VIKRAMADITYA · R33</span>
+        <span class="w-status"><b></b> ALL SYSTEMS GO</span>
+      </div>
+
+      <div class="welcome-center">
+        <p class="w-kicker w-anim" style="--d:.15">// BRIEFING ROOM · PERSONAL FILE</p>
+        <h2 class="w-title w-anim" style="--d:.25"><span>MADHVENDRA WELCOMES YOU TO THE</span><strong>FLIGHT DECK</strong></h2>
+        <div class="w-bar w-anim" style="--d:.4"></div>
+        <p class="w-sub w-anim" style="--d:.5">Deck is clear, engines are idling and your briefing is ready. Strap in, take the throttle, and meet the pilot.<br>Made in honour of 55th anniversary of Op. Trident and Op. Python carried out by the INDIAN NAVY during the 1971 INDO-PAK WAR.</br><br>JAI HIND!</br></p>
+        <div class="w-chips w-anim" style="--d:.6">
+          <span>PILOT · <b>MADHVENDRA PRATAP SINGH</b></span>
+          <span>MISSION · <b>INTRODUCTION</b></span>
+          <span>CLEARANCE · <b>GRANTED</b></span>
+        </div>
+        <div class="w-cta w-anim" style="--d:.75">
+          <button id="welcomeButton" class="w-button" type="button"><span>BEGIN BRIEFING</span><span class="w-arrow">▶</span></button>
+        </div>
+      </div>
+
+      <div class="welcome-radar w-anim" style="--d:.7"><span class="blip b1"></span><span class="blip b2"></span></div>
+      <div class="welcome-bottom w-anim" style="--d:.9">▶ HOLD THE THROTTLE TO TAXI &nbsp;·&nbsp; RELEASE TO PAUSE</div>
+    </section>
+
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loader-mark">✳</div>
+      <div class="loading-title">PREPARING THE FLIGHT DECK</div>
+      <div class="loading-subtitle" id="loadingSubtitle">Loading aircraft systems and 3D models</div>
+      <div class="loading-bar"><span id="loadingBarFill"></span></div>
+      <div class="loading-percent" id="loadingPercent">0%</div>
+    </div>
+    <div class="toast" id="toast">Release to pause the journey</div>
+    <div class="sky-pulse" id="skyPulse"></div>
+    <div class="screen-fade" id="screenFade"></div>
+  </main>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
