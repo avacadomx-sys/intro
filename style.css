@@ -306,3 +306,7 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}
   font-family: var(--stage-font-body);
   color: var(--stage-color-body);
 }
+
+.loading-screen{
+  text-align:center;
+}
