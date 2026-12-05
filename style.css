@@ -135,7 +135,7 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}
 .launch-kicker{font:10px 'DM Mono',monospace;letter-spacing:.16em;color:var(--accent);margin-bottom:24px}
 .launch-reveal h2{font-size:clamp(42px,5vw,68px)}
 .launch-reveal ul{list-style:none;padding:0;margin:28px 0 0}
-.launch-reveal li{padding:13px 0;border-bottom:1px solid var(--line);font-size:13px;color:rgba(234,242,246,.82);display:flex;align-items:center;gap:13px;opacity:0;transform:translateY(10px);transition:opacity .55s,transform .55s}
+.launch-reveal li{padding:13px 0;border-bottom:1px solid var(--line);font-size:13px;color:#000000;display:flex;align-items:center;gap:13px;opacity:0;transform:translateY(10px);transition:opacity .55s,transform .55s}
 .launch-reveal.visible li{opacity:1;transform:translateY(0)}
 .launch-reveal li:before{content:'＋';font:12px 'DM Mono',monospace;color:var(--accent)}
 
@@ -202,7 +202,7 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}
 .w-kicker{margin:0 0 18px;font:13px 'Share Tech Mono',monospace;letter-spacing:.3em;color:var(--w-amber)}
 .welcome .w-title{font-weight:400;letter-spacing:0;line-height:1;margin:0}
 .w-title span{display:block;margin-bottom:10px;font:500 clamp(16px,2vw,26px) 'Oswald',sans-serif;letter-spacing:.42em;color:#fff}
-.w-title strong{display:block;font:400 clamp(54px,9.4vw,140px)/.92 'Black Ops One','Oswald',sans-serif;letter-spacing:.01em;background:linear-gradient(180deg,#fff 0%,#dfe8ee 45%,#8fa2b0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;transform:skewX(-7deg);transform-origin:left bottom;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}
+.w-title strong{display:block;font:400 clamp(54px,9.4vw,140px)/.92 'Black Ops One','Oswald',sans-serif;letter-spacing:.01em;color:#ffffff;transform:skewX(-7deg);transform-origin:left bottom;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}
 .w-bar{width:min(420px,70%);height:6px;margin:22px 0 22px;background:repeating-linear-gradient(-45deg,var(--w-amber) 0 8px,transparent 8px 16px);box-shadow:0 0 14px rgba(255,179,71,.35)}
 .w-sub{max-width:470px;margin:0;font:300 17px/1.7 'Inter','Manrope',sans-serif;color:rgba(240,246,250,.84)}
 .w-chips{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:26px;font:12px 'Share Tech Mono',monospace;letter-spacing:.16em;color:rgba(240,246,250,.6)}
@@ -302,6 +302,7 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--accent)}
 
 /* Paragraph under the title */
 #chapterBody{
+  font-size: 18px;
   font-family: var(--stage-font-body);
   color: var(--stage-color-body);
 }
