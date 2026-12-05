@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 
 /* ================================================================
    PERSONAL INTRODUCTION CONTENT
@@ -101,6 +102,9 @@ scene.fog = new THREE.FogExp2(CONFIG.horizonColor, CONFIG.fogDensity);
 const camera = new THREE.PerspectiveCamera(48, window.innerWidth / window.innerHeight, 0.3, 25000);
 const clock = new THREE.Clock();
 const loader = new GLTFLoader();
+const draco = new DRACOLoader();
+draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+loader.setDRACOLoader(draco);
 
 scene.add(new THREE.HemisphereLight(0xcce6f1, 0x273c46, 2.0));
 const sun = new THREE.DirectionalLight(0xffe8cc, 3.0); sun.position.set(-80, 150, 90); scene.add(sun);
